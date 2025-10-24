@@ -1,0 +1,39 @@
+body {
+    font-family:Arial;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    margin:0;background:#f4f6f8;
+}
+
+.game {
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);width:420px;
+    text-align:center;
+}
+
+.letras button {
+    margin:4px;
+    padding:8px 10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    cursor:pointer;
+}
+
+.letras button:disabled {
+    opacity:0.4;cursor:default;
+}
+
+#palabra {
+    font-size:28px;
+    letter-spacing:6px;
+    margin:16px 0;
+}
+
+#mensaje {
+    height:28px;
+    color:#c00;
+}
